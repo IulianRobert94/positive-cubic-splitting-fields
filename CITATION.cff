@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Equal splitting fields of positive cubic trinomials"
+type: software
+message: "Please cite IulianRobert94 as the author. OpenAI Codex was used as a research and formalization tool."
+authors:
+  - name: "IulianRobert94"
+    website: "https://github.com/IulianRobert94"
+abstract: >-
+  A classification of the seven unordered pairs of distinct positive integers
+  s and t for which X^3+sX+s and X^3+tX+t have the same splitting field over
+  the rationals, with a mathematical proof, exact certificates and Lean
+  formalizations. OpenAI Codex was used as a research and formalization tool.
+keywords:
+  - "cubic number fields"
+  - "algebraic units"
+  - "splitting fields"
+  - "Lean"
+  - "computational number theory"
+version: "1.0.0"
+date-released: "2026-11-30"
+repository-code: "https://github.com/IulianRobert94/positive-cubic-splitting-fields"

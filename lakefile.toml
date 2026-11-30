@@ -1,0 +1,12 @@
+name = "positive_cubic_splitting_fields"
+version = "1.0.0"
+defaultTargets = ["CubicFieldsProof"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+
+[[lean_lib]]
+name = "CubicFieldsProof"
+roots = ["Archimedean", "Classification", "Consecutive", "CommonField", "Complete", "ConjugateCoordinates", "CoordinateRing", "CubicNewton", "DirichletUnits", "EmbeddingData", "ExactChecker", "ExactTable", "GeneratorModel", "Lifting", "ModelClassification", "ModelFromCollision", "Pair", "PrimeCertificates", "QuadraticReal", "RealCubic", "RowSound", "SevenFields", "SharedPowers", "Signature", "SignedLift", "TableBlock0", "TableBlock1", "TableBlock2", "TableBlock3", "TableBlock4", "TableBlock5", "TableCovered", "TableData", "TableReported", "TraceCheckBridge", "TraceIdentities", "TraceValuation"]
