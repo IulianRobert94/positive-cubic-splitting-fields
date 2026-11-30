@@ -1,9 +1,12 @@
 cff-version: 1.2.0
 title: "Equal splitting fields of positive cubic trinomials"
 type: software
-message: "Please cite IulianRobert94 as the author. OpenAI Codex was used as a research and formalization tool."
+message: "Please cite Iulian Robert Andrei as the author. OpenAI Codex was used as a research and formalization tool."
 authors:
-  - name: "IulianRobert94"
+  - family-names: "Andrei"
+    given-names: "Iulian Robert"
+    affiliation: "Independent researcher, Bucharest, Romania"
+    email: "andreiiulianrobert@gmail.com"
     website: "https://github.com/IulianRobert94"
 abstract: >-
   A classification of the seven unordered pairs of distinct positive integers

@@ -1,6 +1,8 @@
 # Equal splitting fields of positive cubic trinomials
 
-**Author** [IulianRobert94](https://github.com/IulianRobert94)
+**Author** [Iulian Robert Andrei](https://github.com/IulianRobert94)
+
+Independent researcher, Bucharest, Romania · [andreiiulianrobert@gmail.com](mailto:andreiiulianrobert@gmail.com) · [GitHub profile](https://github.com/IulianRobert94)
 
 **Research and formalization tool** OpenAI Codex
 
@@ -49,4 +51,6 @@ lake build
 
 The independent integer certificate uses Python 3 and the standard library. Running `python3 audit/certify.py` verifies the 269 rows and prints the seven pairs. [Verifier](audit/certify.py) · [Certificate data](audit/modcert.json)
 
-To cite the work, use **IulianRobert94** as the author and record **OpenAI Codex** as the research and formalization tool. [Citation metadata](CITATION.cff)
+To cite the work, use **Iulian Robert Andrei** as the author and record **OpenAI Codex** as the research and formalization tool. [Citation metadata](CITATION.cff)
+
+[Software Heritage snapshot of the proof sources](https://archive.softwareheritage.org/swh:1:snp:b8a7c669a5eb6f64d243880b2f78eab863edd662/) · [Publication and priority record](PRIORITY.md) · [Lean build history](https://github.com/IulianRobert94/positive-cubic-splitting-fields/actions/workflows/lean.yml)
